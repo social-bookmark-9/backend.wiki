@@ -1,5 +1,5 @@
 ## 🧼 Bubbled
-- [팀원소개]()
+- [팀원소개](https://github.com/social-bookmark-9/backend/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
 
 ## 🚀 Project
 - [기획서]()
