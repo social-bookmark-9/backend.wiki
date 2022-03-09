@@ -29,7 +29,7 @@
       <ul>
         <li>회의록
           <ul>
-            <li><a href="https://github.com/social-bookmark-9/backend/wiki/_Sidebar/_edit"> 22.03.09 </a></li>
+            <li><a href=""> 22.03.09 </a></li>
           </ul>
         </li>
         <li>멘토링
