@@ -5,7 +5,7 @@
 - [기획서]()
 - [기술스택]()
 - [API설계]()
-- [DB모델링]()
+- [DB모델링](https://github.com/social-bookmark-9/backend/wiki/DB-%EB%AA%A8%EB%8D%B8%EB%A7%81)
 
 ## ❗️ Ground Rule
 - [컨벤션]()
