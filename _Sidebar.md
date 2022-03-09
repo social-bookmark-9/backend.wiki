@@ -23,8 +23,10 @@
 ## 📝 Meeting Log
 <details>
     <summary>1주차 회의록</summary>
-    <div markdown="1"> 
-        - [22.03.09]()
+    <div markdown="1">
+      <ul>
+        <li><a href="https://github.com/social-bookmark-9/backend/wiki/_Sidebar/_edit"> 22.03.09 </a></li>
+      </ul>
     </div>
 </details>
 
