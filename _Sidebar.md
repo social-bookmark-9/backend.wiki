@@ -1,4 +1,4 @@
-## 🧼 Bubbled
+## 🧼 BUUBBLED
 - [팀원소개]()
 
 ## 🚀 Project
