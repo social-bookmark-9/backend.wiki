@@ -3,6 +3,7 @@
 
 ## 🚀 Project
 - [기획서](https://github.com/social-bookmark-9/backend/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
+- [주요기능]()
 - [기술스택]()
 - [API설계]()
 - [DB모델링](https://github.com/social-bookmark-9/backend/wiki/DB-%EB%AA%A8%EB%8D%B8%EB%A7%81)
