@@ -23,8 +23,8 @@
 ## 📝 Meeting Log
 <details>
     <summary>1주차 회의록</summary>
-
-    - [22.03.09]()
-
+    <div markdown="1"> 
+        - [22.03.09]()
+    </div>
 </details>
 
