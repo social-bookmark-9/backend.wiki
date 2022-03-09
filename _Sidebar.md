@@ -9,10 +9,11 @@
 - [DB모델링](https://github.com/social-bookmark-9/backend/wiki/DB-%EB%AA%A8%EB%8D%B8%EB%A7%81)
 
 ## ❗️ Ground Rule
-- [컨벤션]()
+- [커밋컨벤션]()
+- [PR컨벤션]()
 - [브랜치전략](https://github.com/social-bookmark-9/backend/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98%EC%A0%84%EB%9E%B5)
-- [팀규칙]()
 - [코딩컨벤션]()
+- [팀규칙]()
 - [와이어프레임](https://www.figma.com/file/4nSqrNMM5VqxN6AcbFJJI0/%ED%95%AD%ED%95%B4-5%EA%B8%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0%3A1)
 
 ## 🤔 Discussion
