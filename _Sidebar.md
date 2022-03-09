@@ -11,7 +11,7 @@
 
 ## ❗️ Ground Rule
 - [협업절차](https://github.com/social-bookmark-9/backend/wiki/%ED%98%91%EC%97%85%EC%A0%88%EC%B0%A8)
-- [이슈컨벤션]()
+- [이슈컨벤션](https://github.com/social-bookmark-9/backend/wiki/%EC%9D%B4%EC%8A%88%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [커밋컨벤션](https://github.com/social-bookmark-9/backend/wiki/%EC%BB%A4%EB%B0%8B%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [PR컨벤션](https://github.com/social-bookmark-9/backend/wiki/PR%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [브랜치전략](https://github.com/social-bookmark-9/backend/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98%EC%A0%84%EB%9E%B5)
