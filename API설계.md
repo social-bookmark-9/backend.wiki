@@ -18,7 +18,7 @@
 http://localhost:8080/api/articles
 ```
 
-### BODY (JSON)
+#### BODY (JSON)
 ```json
 {
     "url": "www.naver.com",
@@ -31,7 +31,7 @@ http://localhost:8080/api/articles
 }
 ```
 
-### RESPONSE
+#### RESPONSE
 ```json
 {
     "message": "북마크를 저장했습니다."
