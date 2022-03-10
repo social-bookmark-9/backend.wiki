@@ -37,3 +37,14 @@ http://localhost:8080/api/articles
     "message": "북마크를 저장했습니다."
 }
 ```
+
+#### Error
+```json
+{
+    (url) "message": "올바른 URL형식이 아닙니다."
+    (titleOg) "message": "잘못된 입력입니다."
+    (imgOg) "message": "잘못된 입력입니다."
+    (hashTag) "message": "잘못된 입력입니다."
+    (articleFolder) "message": "잘못된 입력입니다."
+}
+```
