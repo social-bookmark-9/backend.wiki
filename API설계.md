@@ -38,7 +38,7 @@ http://localhost:8080/api/articles
 }
 ```
 
-#### Error
+#### ERROR
 ```json
 {
     "message": "올바른 URL형식이 아닙니다. (url)"
