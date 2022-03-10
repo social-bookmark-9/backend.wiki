@@ -27,6 +27,6 @@ http://localhost:8080/api/articles
    "review": "재미있었습니다.",
    "reviewHide": false,
    "hashTag": [ "IT", "과학", "문화" ],
-   "articleFolder: "IT모음"
+   "articleFolder": "IT모음"
 }
 ```
