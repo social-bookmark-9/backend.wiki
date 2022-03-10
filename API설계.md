@@ -19,7 +19,7 @@ http://localhost:8080/api/articles
 ```
 
 #### BODY (JSON)
-```
+```json
 {
    "url": "www.naver.com",
    "titleOg": "네이버",
