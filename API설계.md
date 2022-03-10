@@ -8,32 +8,25 @@
 - [마이 페이지](#마이-페이지)
 - [알람](#알람)
 
-</br>
 
-### 유저
-
-</br>
+<br/>
 
 ### 아티클
 
-</br>
+#### **POST** 아티클 생성하기
+```
+http://localhost:8080/api/articles
+```
 
-### 아티클 폴더
-
-</br>
-
-### 검색 페이지
-
-</br>
-
-### 상세 페이지
-
-</br>
-
-### 마이 페이지
-
-</br>
-
-### 알람
-
-
+#### BODY (JSON)
+```
+{
+   "url": "www.naver.com",
+   "titleOg": "네이버",
+   "imgOg": "www.naver.com",
+   "review": "재미있었습니다.",
+   "reviewHide: false,
+   "hashTag": [ "IT", "과학", "문화" ],
+   "articleFolder: "IT모음"
+}
+```
