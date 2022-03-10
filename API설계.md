@@ -21,12 +21,19 @@ http://localhost:8080/api/articles
 ### BODY (JSON)
 ```json
 {
-   "url": "www.naver.com",
-   "titleOg": "네이버",
-   "imgOg": "www.naver.com",
-   "review": "재미있었습니다.",
-   "reviewHide": false,
-   "hashTag": [ "IT", "과학", "문화" ],
-   "articleFolder": "IT모음"
+    "url": "www.naver.com",
+    "titleOg": "네이버",
+    "imgOg": "www.naver.com",
+    "review": "재미있었습니다.",
+    "reviewHide": false,
+    "hashTag": [ "IT", "과학", "문화" ],
+    "articleFolder": "IT모음"
+}
+```
+
+### RESPONSE
+```json
+{
+    "message": "북마크를 저장했습니다."
 }
 ```
