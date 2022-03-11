@@ -37,13 +37,13 @@ http://localhost:8080/api/articles
 }
 ```
 
-#### ERROR
+#### ERROR (실제 오류 문구에서 괄호는 생략됩니다.)
 ```json
 {
     "message": "올바른 URL형식이 아닙니다. (url)"
-    "message": "잘못된 입력입니다. (titleOg)"
-    "message": "잘못된 입력입니다. (imgOg)"
-    "message": "잘못된 입력입니다. (contentOg)"
+    "message": "titleOg가 없습니다. (titleOg)"
+    "message": "imgOg가 없습니다. (imgOg)"
+    "message": "contentOg가 없습니다. (contentOg)"
     "message": "한 개 이상의 태그를 선택해야 합니다. (hashTag)"
     "message": "잘못된 입력입니다. (articleFolder)"
 }
