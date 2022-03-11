@@ -37,7 +37,7 @@ http://localhost:8080/api/articles
 }
 ```
 
-#### ERROR (실제 오류 문구에서 괄호는 생략됩니다.)
+#### ERROR (실제 오류 메세지에서 괄호안 내용은 생략됩니다)
 ```json
 {
   "message": "올바른 URL형식이 아닙니다. (url)",
@@ -73,7 +73,7 @@ http://localhost:8080/api/articles/{articleId}
 }
 ```
 
-#### ERROR
+#### ERROR (실제 오류 메세지에서 괄호안 내용은 생략됩니다)
 ```json
 {
   "message": "한 개 이상의 태그를 선택해야 합니다. (hashtag)"
