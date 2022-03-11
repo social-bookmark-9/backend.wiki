@@ -44,3 +44,21 @@
       </ul>
     </div>
 </details>
+
+<details>
+    <summary>2주차</summary>
+    <div markdown="1">
+      <ul>
+        <li>회의록
+          <ul>
+            <li><a href="">  </a></li>
+          </ul>
+        </li>
+        <li>멘토링
+          <ul>
+            <li><a href=""> </a></li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+</details>
