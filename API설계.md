@@ -34,7 +34,7 @@ http://localhost:8080/api/articles
 #### RESPONSE
 ```json
 {
-    "message": "북마크를 저장했습니다."
+    "message": "링크가 추가되었습니다."
 }
 ```
 
@@ -53,7 +53,7 @@ http://localhost:8080/api/articles
 
 ### **PATCH** 아티클 수정
 ```
-http://localhost:8080/api/articles/{article.ID}
+http://localhost:8080/api/articles/{articleId}
 ```
 
 #### BODY (JSON)
@@ -72,7 +72,7 @@ http://localhost:8080/api/articles/{article.ID}
 #### RESPONSE
 ```json
 {
-    "message": "북마크를 저장했습니다."
+    "message": "링크가 수정되었습니다."
 }
 ```
 
