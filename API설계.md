@@ -24,8 +24,7 @@ http://localhost:8080/api/articles
     "url": "www.naver.com",
     "titleOg": "네이버",
     "imgOg": "www.naver.com",
-    "review": "재미있었습니다.",
-    "reviewHide": false,
+    "contentOg": "네이버 좋아요",
     "hashTag": { "IT", "과학", "문화" },
     "articleFolder": "IT모음"
 }
@@ -44,7 +43,8 @@ http://localhost:8080/api/articles
     "message": "올바른 URL형식이 아닙니다. (url)"
     "message": "잘못된 입력입니다. (titleOg)"
     "message": "잘못된 입력입니다. (imgOg)"
-    "message": "잘못된 입력입니다. (hashTag)"
+    "message": "잘못된 입력입니다. (contentOg)"
+    "message": "한 개 이상의 태그를 선택해야 합니다. (hashTag)"
     "message": "잘못된 입력입니다. (articleFolder)"
 }
 ```
