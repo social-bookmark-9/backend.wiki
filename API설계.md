@@ -25,7 +25,7 @@ http://localhost:8080/api/articles
   "titleOg": "네이버",
   "imgOg": "www.naver.com",
   "contentOg": "네이버 좋아요",
-  "hashTag": [ "IT", "과학", "문화" ],
+  "hashtag": [ "IT", "과학", "문화" ],
   "articleFolder": "IT모음"
 }
 ```
@@ -40,12 +40,12 @@ http://localhost:8080/api/articles
 #### ERROR (실제 오류 문구에서 괄호는 생략됩니다.)
 ```json
 {
-  "message": "올바른 URL형식이 아닙니다. (url)"
+  "message": "올바른 URL형식이 아닙니다. (url)",
   "message": "titleOg가 없습니다. (titleOg)"
   "message": "imgOg가 없습니다. (imgOg)"
   "message": "contentOg가 없습니다. (contentOg)"
-  "message": "한 개 이상의 태그를 선택해야 합니다. (hashTag)"
-  "message": "잘못된 입력입니다. (articleFolder)"
+  "message": "한 개 이상의 태그를 선택해야 합니다. (hashtag)"
+  "message": "아티클 폴더를 반드시 선택해야 합니다. (articleFolder)"
 }
 ```
 
@@ -59,13 +59,10 @@ http://localhost:8080/api/articles/{articleId}
 #### BODY (JSON)
 ```json
 {
-    "url": "www.naver.com",
-    "titleOg": "네이버",
-    "imgOg": "www.naver.com",
-    "review": "재미있었습니다.",
-    "reviewHide": false,
-    "hashTag": [ "IT", "과학", "문화" ],
-    "articleFolder": "IT모음"
+  "review": "이직에 정말 유익했습니다.",
+  "reviewHide": true,
+  "hashtag": [ "커리어", "업무스킬", "IT" ],
+  "articleFolder": "이직할 때 읽자",
 }
 ```
 
@@ -79,10 +76,7 @@ http://localhost:8080/api/articles/{articleId}
 #### ERROR
 ```json
 {
-    "message": "올바른 URL형식이 아닙니다. (url)"
-    "message": "잘못된 입력입니다. (titleOg)"
-    "message": "잘못된 입력입니다. (imgOg)"
-    "message": "잘못된 입력입니다. (hashTag)"
-    "message": "잘못된 입력입니다. (articleFolder)"
+  "message": "한 개 이상의 태그를 선택해야 합니다. (hashtag)"
+  "message": "아티클 폴더를 반드시 선택해야 합니다. (articleFolder)"
 }
 ```
