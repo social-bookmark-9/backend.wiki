@@ -62,7 +62,7 @@ http://localhost:8080/api/articles/{articleId}
   "review": "이직에 정말 유익했습니다.",
   "reviewHide": true,
   "hashtag": [ "커리어", "업무스킬", "IT" ],
-  "articleFolder": "이직할 때 읽자",
+  "articleFolder": "이직 꿀팁",
 }
 ```
 
