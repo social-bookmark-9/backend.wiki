@@ -20,10 +20,8 @@
 
 ## 🤔 Discussion
 - 
--
 
 ## 🐞 Trouble Shooting
--
 -
 
 ## 📝 Meeting Log
