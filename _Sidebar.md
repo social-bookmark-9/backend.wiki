@@ -54,7 +54,7 @@
         </li>
         <li>멘토링
           <ul>
-            <li><a href=""> </a></li>
+            <li><a href="https://github.com/social-bookmark-9/backend/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-(22.03.12)">22.03.12</a></li>
           </ul>
         </li>
       </ul>
