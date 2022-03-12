@@ -16,7 +16,7 @@
 - [PR컨벤션](https://github.com/social-bookmark-9/backend/wiki/PR%EC%BB%A8%EB%B2%A4%EC%85%98)
 - [브랜치전략](https://github.com/social-bookmark-9/backend/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98%EC%A0%84%EB%9E%B5)
 - [코딩컨벤션](https://github.com/social-bookmark-9/backend/wiki/%EC%BD%94%EB%94%A9%EC%BB%A8%EB%B2%A4%EC%85%98)
-- [팀규칙]()
+- [팀규칙](https://github.com/social-bookmark-9/backend/wiki/%ED%8C%80%EA%B7%9C%EC%B9%99)
 
 ## 🤔 Discussion
 - 
