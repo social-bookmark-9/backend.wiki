@@ -8,6 +8,7 @@
 - [API설계](https://github.com/social-bookmark-9/backend/wiki/API%EC%84%A4%EA%B3%84)
 - [DB모델링](https://github.com/social-bookmark-9/backend/wiki/DB%EB%AA%A8%EB%8D%B8%EB%A7%81)
 - [디자인](https://www.figma.com/file/4nSqrNMM5VqxN6AcbFJJI0/%ED%95%AD%ED%95%B4-5%EA%B8%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0%3A1)
+- [워크플로우](https://www.figma.com/file/eUAM7Sa8x6lycaD5Mki5yn/BubbleD-FlowChart?node-id=0%3A1)
 
 ## ❗️ Ground Rule
 - [협업절차](https://github.com/social-bookmark-9/backend/wiki/%ED%98%91%EC%97%85%EC%A0%88%EC%B0%A8)
