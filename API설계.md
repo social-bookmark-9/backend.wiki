@@ -66,9 +66,9 @@ http://localhost:8080/api/articles
   "titleOg": "네이버",
   "imgOg": "www.naver.com",
   "contentOg": "네이버 좋아요",
-  "firstHashtag": "IT",
-  "secondHashtag": "이직",
-  "thirdHashtag": "개발",
+  "hashtag1": "IT",
+  "hashtag2": "과학",
+  "hashtag3": "이직",
   "articleFolder": "IT모음"
 }
 ```
@@ -106,9 +106,9 @@ http://localhost:8080/api/articles/{articleId}
 {
   "review": "이직에 정말 유익했습니다.",
   "reviewHide": true,
-  "firstHashtag": "IT",
-  "secondHashtag": "이직",
-  "thirdHashtag": "개발",
+  "hashtag1": "IT",
+  "hashtag2": "과학",
+  "hashtag3": "이직",
   "articleFolder": "이직 꿀팁",
 }
 ```
