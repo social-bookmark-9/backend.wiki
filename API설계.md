@@ -35,7 +35,8 @@ http://localhost:8080/api/articles/{id}
     "titleOg": "이직하는 꿀팁",
     "contentOg": "매년 이직하는 개발자의 인터뷰",
     "reivew": "이직 초보들은 필독!!",
-    "reviewHide": false
+    "reviewHide": false,
+    "readCount": 1
   }
 }
 ```
