@@ -129,3 +129,35 @@ http://localhost:8080/api/articles/{articleId}
   "message": "아티클 폴더를 반드시 선택해야 합니다. (articleFolder)"
 }
 ```
+
+<br/>
+
+### **PATCH** 아티클 리뷰 수정
+```
+http://localhost:8080/api/articles/review/{id}
+```
+
+#### BODY (JSON)
+```json
+{
+  "review": "리뷰 내용"
+}
+```
+
+#### RESPONSE
+```json
+{
+  "status": true,
+  "message": "메모가 수정되었습니다.",
+  "data": {
+    "review": "리뷰 내용",
+  }
+}
+```
+
+#### ERROR (실제 오류 메세지에서 괄호안 내용은 생략됩니다)
+```json
+{
+  NOT NULL (review)
+}
+```
