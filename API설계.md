@@ -63,14 +63,14 @@ http://localhost:8080/api/articles
 #### BODY (JSON)
 ```json
 {
-  "url": "www.naver.com",
-  "titleOg": "네이버",
-  "imgOg": "www.naver.com",
-  "contentOg": "네이버 좋아요",
-  "hashtag1": "IT",
-  "hashtag2": "과학",
-  "hashtag3": "이직",
-  "articleFolder": "IT모음"
+  "url": String,
+  "titleOg": String,
+  "imgOg": String,
+  "contentOg": String,
+  "hashtag1": String,
+  "hashtag2": String,
+  "hashtag3": String,
+  "articleFolder": String
 }
 ```
 
@@ -105,12 +105,12 @@ http://localhost:8080/api/articles/{articleId}
 #### BODY (JSON)
 ```json
 {
-  "review": "이직에 정말 유익했습니다.",
-  "reviewHide": true,
-  "hashtag1": "IT",
-  "hashtag2": "과학",
-  "hashtag3": "이직",
-  "articleFolder": "이직 꿀팁"
+  "review": String,
+  "reviewHide": boolean,
+  "hashtag1": String,
+  "hashtag2": String,
+  "hashtag3": String,
+  "articleFolder": String
 }
 ```
 
@@ -141,7 +141,7 @@ http://localhost:8080/api/articles/review/{id}
 #### BODY (JSON)
 ```json
 {
-  "review": "리뷰 내용"
+  "review": String
 }
 ```
 
