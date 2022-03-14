@@ -44,10 +44,10 @@ http://localhost:8080/api/articles/{id}
 ```json
 {
   "message": "올바른 URL형식이 아닙니다. (url)",
-  "message": "titleOg가 없습니다. (titleOg)"
-  "message": "imgOg가 없습니다. (imgOg)"
-  "message": "contentOg가 없습니다. (contentOg)"
-  "message": "한 개 이상의 태그를 선택해야 합니다. (hashtag)"
+  "message": "titleOg가 없습니다. (titleOg)",
+  "message": "imgOg가 없습니다. (imgOg)",
+  "message": "contentOg가 없습니다. (contentOg)",
+  "message": "한 개 이상의 태그를 선택해야 합니다. (hashtag)",
   "message": "아티클 폴더를 반드시 선택해야 합니다. (articleFolder)"
 }
 ```
@@ -86,10 +86,10 @@ http://localhost:8080/api/articles
 ```json
 {
   "message": "올바른 URL형식이 아닙니다. (url)",
-  "message": "titleOg가 없습니다. (titleOg)"
-  "message": "imgOg가 없습니다. (imgOg)"
-  "message": "contentOg가 없습니다. (contentOg)"
-  "message": "한 개 이상의 태그를 선택해야 합니다. (hashtag)"
+  "message": "titleOg가 없습니다. (titleOg)",
+  "message": "imgOg가 없습니다. (imgOg)",
+  "message": "contentOg가 없습니다. (contentOg)",
+  "message": "한 개 이상의 태그를 선택해야 합니다. (hashtag)",
   "message": "아티클 폴더를 반드시 선택해야 합니다. (articleFolder)"
 }
 ```
@@ -109,7 +109,7 @@ http://localhost:8080/api/articles/{articleId}
   "hashtag1": "IT",
   "hashtag2": "과학",
   "hashtag3": "이직",
-  "articleFolder": "이직 꿀팁",
+  "articleFolder": "이직 꿀팁"
 }
 ```
 
@@ -125,7 +125,7 @@ http://localhost:8080/api/articles/{articleId}
 #### ERROR (실제 오류 메세지에서 괄호안 내용은 생략됩니다)
 ```json
 {
-  "message": "한 개 이상의 태그를 선택해야 합니다. (hashtag)"
+  "message": "한 개 이상의 태그를 선택해야 합니다. (hashtag)",
   "message": "아티클 폴더를 반드시 선택해야 합니다. (articleFolder)"
 }
 ```
@@ -148,9 +148,9 @@ http://localhost:8080/api/articles/review/{id}
 ```json
 {
   "status": true,
-  "message": "메모가 수정되었습니다.",
+  "message": "메모가 수정되었습니다.",
   "data": {
-    "review": "리뷰 내용",
+    "review": "리뷰 내용"
   }
 }
 ```
@@ -158,6 +158,6 @@ http://localhost:8080/api/articles/review/{id}
 #### ERROR (실제 오류 메세지에서 괄호안 내용은 생략됩니다)
 ```json
 {
-  NOT NULL (review)
+  "message": "NOT NULL (review, 임시)"
 }
 ```
