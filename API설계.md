@@ -27,7 +27,7 @@ http://localhost:8080/api/articles/{id}
 ```json
 {
   "status": true,
-  "message": "링크를 성공적으로 가져왔습니다.",
+  "message": "아티클 조회 성공",
   "data": {
     "hashtag1": "IT",
     "hashtag2": "과학",
@@ -78,7 +78,7 @@ http://localhost:8080/api/articles
 ```json
 {
   "status": true,
-  "message": "링크가 추가되었습니다.",
+  "message": "아티클 추가 성공",
   "data": ""
 }
 ```
@@ -118,7 +118,7 @@ http://localhost:8080/api/articles/{articleId}
 ```json
 {
   "status": true,
-  "message": "링크가 수정되었습니다.",
+  "message": "아티클 수정 성공",
   "data": ""
 }
 ```
@@ -149,7 +149,7 @@ http://localhost:8080/api/articles/review/{id}
 ```json
 {
   "status": true,
-  "message": "메모가 수정되었습니다.",
+  "message": "아티클 리뷰 수정 성공",
   "data": {
     "review": "리뷰 내용"
   }
