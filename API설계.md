@@ -163,3 +163,30 @@ http://localhost:8080/api/articles/review/{id}
 }
 ```
 
+<br/>
+
+### **PATCH** 아티클 리뷰 가리기
+```
+http://localhost:8080/api/articles/reviewhide/{id}
+```
+
+#### BODY (JSON)
+```json
+{ }
+```
+
+#### RESPONSE
+```json
+{
+  "status": true,
+  "message": "리뷰 가리기 성공",
+  "data": {
+    "reviewHide": true
+  }
+}
+```
+
+#### ERROR (실제 오류 메세지에서 괄호안 내용은 생략됩니다)
+```json
+{ }
+```
