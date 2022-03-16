@@ -1,5 +1,5 @@
 ## ERD
-<img width="800" alt="erd" src="https://user-images.githubusercontent.com/76833697/158428924-c0ade249-4d92-4cc5-aab3-9f1aa24891af.png">
+<img width="800" alt="erd" src="https://user-images.githubusercontent.com/76833697/158637198-96b54008-ea76-4d89-a9db-37e0b30a72d1.png">
 
 ## 관계
 - 멤버 → 해시태그 (1 : 1, 양방향)
@@ -11,4 +11,4 @@
 - 알람 → 멤버 (N : 1, 단방향) <양방향 수정예정>
 - 리마인더 → 아티클 (1 : 1, 양방향)
 
-수정 : 22.03.16
+수정 : 22.03.17
