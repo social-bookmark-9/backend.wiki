@@ -26,3 +26,7 @@
 -
 
 ## 📝 Meeting Log
+- [22.03.09 (기획멘토링)](https://github.com/social-bookmark-9/backend/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-(22.03.09))
+- [22.03.12 (기술멘토링)](https://github.com/social-bookmark-9/backend/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-(22.03.12))
+- [22.03.16 (기획멘토링)]
+
