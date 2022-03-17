@@ -20,7 +20,7 @@
 - [팀규칙](https://github.com/social-bookmark-9/backend/wiki/%ED%8C%80%EA%B7%9C%EC%B9%99)
 
 ## 🤔 Discussion
-- [JPA Entity에서 기본형vs래퍼형](https://github.com/social-bookmark-9/backend/wiki/JPA-Entity%EC%97%90%EC%84%9C-%EA%B8%B0%EB%B3%B8%ED%98%95vs%EB%9E%98%ED%8D%BC%ED%98%95/_edit)
+- [JPA Entity에서 기본형vs래퍼형](https://github.com/social-bookmark-9/backend/wiki/JPA-Entity%EC%97%90%EC%84%9C-%EA%B8%B0%EB%B3%B8%ED%98%95vs%EB%9E%98%ED%8D%BC%ED%98%95)
 
 ## 🐞 Trouble Shooting
 -
