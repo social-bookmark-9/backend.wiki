@@ -20,7 +20,7 @@
 - [팀규칙](https://github.com/social-bookmark-9/backend/wiki/%ED%8C%80%EA%B7%9C%EC%B9%99)
 
 ## 🤔 Discussion
-- 
+- [JPA Entity에서 기본형vs래퍼형]()
 
 ## 🐞 Trouble Shooting
 -
