@@ -1,5 +1,5 @@
 ## ERD
-<img width="800" alt="erd" src="https://user-images.githubusercontent.com/76833697/159427102-7e2ec5a5-af1a-4b30-a640-2578b2ea1325.png">
+<img width="800" alt="erd" src="https://user-images.githubusercontent.com/76833697/159430883-4892e5da-f58e-43fc-8ded-12e358904179.png">
 
 ## 관계
 - 멤버 → 해시태그 (1 : 1, 양방향)
