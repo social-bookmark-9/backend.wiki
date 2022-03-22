@@ -1,8 +1,9 @@
 ## ERD
-<img width="800" alt="erd" src="https://user-images.githubusercontent.com/76833697/159430883-4892e5da-f58e-43fc-8ded-12e358904179.png">
+<img width="800" alt="erd" src="https://user-images.githubusercontent.com/76833697/159447325-87d90d60-b78a-445a-9a20-17ab749a5664.png">
 
 ## 관계
 - 멤버 → 해시태그 (1 : 1, 양방향)
+- 아티클 → 멤버 (N : 1, 단방향)
 - 아티클 → 해시태그 (1 : 1, 양방향)
 - 아티클 → 아티클 폴더 (N : 1 양방향)
 - 아티클 폴더 → 멤버 (N : 1, 양방향)
