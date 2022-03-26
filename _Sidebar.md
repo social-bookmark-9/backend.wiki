@@ -32,4 +32,4 @@
 - [22.03.19 (기술)](https://github.com/social-bookmark-9/backend/wiki/22.03.19-(%EA%B8%B0%EC%88%A0%EB%A9%98%ED%86%A0%EB%A7%81))
 - [22.03.23 (기획)](https://github.com/social-bookmark-9/backend/wiki/22.03.23-(%EA%B8%B0%ED%9A%8D%EB%A9%98%ED%86%A0%EB%A7%81))
 - [22.03.26 (기술)](https://github.com/social-bookmark-9/backend/wiki/22.03.26-(%EA%B8%B0%EC%88%A0))
-- [22.03.26 (중간발표 피드백)]()
+- [22.03.26 (중간발표 피드백)](https://github.com/social-bookmark-9/backend/wiki/22.03.26-(%EC%A4%91%EA%B0%84%EB%B0%9C%ED%91%9C-%ED%94%BC%EB%93%9C%EB%B0%B1))
