@@ -1,5 +1,5 @@
 ## ERD
-<img width="800" alt="erd" src="https://user-images.githubusercontent.com/76833697/159447325-87d90d60-b78a-445a-9a20-17ab749a5664.png">
+<img width="800" alt="erd" src="https://user-images.githubusercontent.com/76833697/160228811-a41c505e-2ef1-4fd2-8c9a-38f5a94bf701.png">
 
 ## 관계
 - 멤버 → 해시태그 (1 : 1, 양방향)
@@ -12,4 +12,6 @@
 - 알람 → 멤버 (N : 1, 단방향) <양방향 수정예정 | 보류>
 - 리마인더 → 아티클 (1 : 1, 양방향)
 
-수정 : 22.03.22
+수정 : 22.03.26
+
+- 22.03.26: 아티클 폴더에 폴더 해시태그 필드 추가
