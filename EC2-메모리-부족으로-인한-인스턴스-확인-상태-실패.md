@@ -10,12 +10,8 @@
 
 <img width="678" alt="스크린샷 2022-03-30 오후 12 14 52" src="https://user-images.githubusercontent.com/76833697/160744280-62273508-c21f-497a-b53d-b019b7d6bcf6.png">
 
-
-
-
-
 #### 해결
-- 
+- 프리티어의 한계
 
 #### 결론
-- 
+- AWS CloudWatch 도입하여 EC2 메모리 실시간 모니터링 적용 예정
