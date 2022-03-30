@@ -27,6 +27,7 @@
 - [잘못된 연관관계 매핑에 따른 비효율적인 로직 문제](https://github.com/social-bookmark-9/backend/wiki/%EC%9E%98%EB%AA%BB%EB%90%9C-%EB%A7%A4%ED%95%91%EA%B4%80%EA%B3%84%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%B9%84%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EB%A1%9C%EC%A7%81-%EC%9E%91%EC%84%B1-%EB%AC%B8%EC%A0%9C)
 - [CI 진행중 생긴 에러 핸들링](https://github.com/social-bookmark-9/backend/wiki/CI-(Github-Action)-%EC%A4%91-%EC%A7%84%ED%96%89%ED%95%9C-%EC%97%90%EB%9F%AC-%ED%95%B8%EB%93%A4%EB%A7%81)
 - [Github에 잘못올라간 파일 히스토리 제거하기](https://github.com/social-bookmark-9/backend/wiki/Github%EC%97%90-%EC%9E%98%EB%AA%BB%EC%98%AC%EB%9D%BC%EA%B0%84-%ED%8C%8C%EC%9D%BC-%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0)
+- [EC2 메모리 부족으로 인한 인스턴스 연결성 검사 실패](https://github.com/social-bookmark-9/backend/wiki/EC2-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%B6%80%EC%A1%B1%EC%9C%BC%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%ED%99%95%EC%9D%B8-%EC%83%81%ED%83%9C-%EC%8B%A4%ED%8C%A8)
 
 ## 📝 Meeting Log
 - [22.03.09 (기획)](https://github.com/social-bookmark-9/backend/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-(22.03.09))
