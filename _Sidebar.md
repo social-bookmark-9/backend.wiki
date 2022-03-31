@@ -10,6 +10,7 @@
 - [디자인](https://www.figma.com/file/4nSqrNMM5VqxN6AcbFJJI0/%ED%95%AD%ED%95%B4-5%EA%B8%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0%3A1)
 - [워크플로우](https://www.figma.com/file/eUAM7Sa8x6lycaD5Mki5yn/BubbleD-FlowChart?node-id=0%3A1)
 - [중간발표](https://docs.google.com/presentation/d/1pbfODXSTyGv32ee_cdlpAdWYh4ufSanWtl4wrxei2Q8/edit#slide=id.p)
+- [서비스 아키텍쳐](https://github.com/social-bookmark-9/backend/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
 
 ## ❗️ Ground Rule
 - [협업절차](https://github.com/social-bookmark-9/backend/wiki/%ED%98%91%EC%97%85%EC%A0%88%EC%B0%A8)
