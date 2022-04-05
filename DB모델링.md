@@ -1,7 +1,9 @@
-## ERD
+## DB모델링
+
+### ERD
 <img width="800" alt="erd" src="https://user-images.githubusercontent.com/76833697/160228811-a41c505e-2ef1-4fd2-8c9a-38f5a94bf701.png">
 
-## 관계
+### 관계
 - 멤버 → 해시태그 (1 : 1, 양방향)
 - 아티클 → 멤버 (N : 1, 단방향)
 - 아티클 → 해시태그 (1 : 1, 양방향)
