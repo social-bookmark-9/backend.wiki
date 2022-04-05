@@ -1,8 +1,8 @@
 ## 🧼 Bubbled
 - [팀원소개](https://github.com/social-bookmark-9/backend/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
+- [기획 의도](https://github.com/social-bookmark-9/backend/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
 ## 🚀 Project
-- [기획서](https://github.com/social-bookmark-9/backend/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 - [주요기능](https://github.com/social-bookmark-9/backend/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5)
 - [기술스택](https://github.com/social-bookmark-9/backend/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
 - [API설계](https://www.notion.so/fd1d1c5c6a3c42bbbfe18d4cf029c284?v=e7f88371b99b4da895856e98dc20432a)
