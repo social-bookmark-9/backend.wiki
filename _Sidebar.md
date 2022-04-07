@@ -44,4 +44,4 @@
 - [22.03.30 (기획)](https://github.com/social-bookmark-9/backend/wiki/22.03.30-(%EA%B8%B0%ED%9A%8D))
 - [22.04.02 (기술)](https://github.com/social-bookmark-9/backend/wiki/22.04.02-(%EA%B8%B0%EC%88%A0))
 - [22.04.07 (최종발표 피드백)](https://github.com/social-bookmark-9/backend/wiki/22.04.07-(%EC%B5%9C%EC%A2%85%EB%B0%9C%ED%91%9C-%ED%94%BC%EB%93%9C%EB%B0%B1))
-- [22.04.07 (기획)]()
+- [22.04.07 (기획)](https://github.com/social-bookmark-9/backend/wiki/22.04.07-(%EA%B8%B0%ED%9A%8D))
