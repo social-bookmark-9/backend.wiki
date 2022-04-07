@@ -1,4 +1,4 @@
-## 🧼 Bubbled
+## ☁︎ Bubbled
 - [팀원소개](https://github.com/social-bookmark-9/backend/wiki/%ED%8C%80%EC%9B%90%EC%86%8C%EA%B0%9C)
 - [기획 의도](https://github.com/social-bookmark-9/backend/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
 
