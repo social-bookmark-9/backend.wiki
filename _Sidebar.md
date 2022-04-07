@@ -5,7 +5,7 @@
 ## 🚀 Project
 - [주요기능](https://github.com/social-bookmark-9/backend/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%A3%BC%EC%9A%94%EA%B8%B0%EB%8A%A5)
 - [기술스택](https://github.com/social-bookmark-9/backend/wiki/%EA%B8%B0%EC%88%A0%EC%8A%A4%ED%83%9D)
-- [API설계](https://bubbled.notion.site/fd1d1c5c6a3c42bbbfe18d4cf029c284?v=e7f88371b99b4da895856e98dc20432a)
+- [API설계](https://jlog.notion.site/fd1d1c5c6a3c42bbbfe18d4cf029c284?v=e7f88371b99b4da895856e98dc20432a)
 - [DB모델링](https://github.com/social-bookmark-9/backend/wiki/DB%EB%AA%A8%EB%8D%B8%EB%A7%81)
 - [서비스 아키텍쳐](https://github.com/social-bookmark-9/backend/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%95%84%ED%82%A4%ED%85%8D%EC%B3%90)
 - [디자인](https://www.figma.com/file/4nSqrNMM5VqxN6AcbFJJI0/%ED%95%AD%ED%95%B4-5%EA%B8%B0-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8?node-id=0%3A1)
