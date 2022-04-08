@@ -1,4 +1,4 @@
-## AWS 권한문제 (CodeDeploy)
+## AWS CodeDeploy의 파일 생성 권한 이슈
 
 ### 문제 발생
 
