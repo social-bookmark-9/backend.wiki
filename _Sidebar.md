@@ -32,7 +32,7 @@
 - [Github에 잘못올라간 파일 히스토리 제거하기](https://github.com/social-bookmark-9/backend/wiki/Github%EC%97%90-%EC%9E%98%EB%AA%BB%EC%98%AC%EB%9D%BC%EA%B0%84-%ED%8C%8C%EC%9D%BC-%ED%9E%88%EC%8A%A4%ED%86%A0%EB%A6%AC-%EC%A0%9C%EA%B1%B0%ED%95%98%EA%B8%B0)
 - [인스턴스 연결성 검사 실패](https://github.com/social-bookmark-9/backend/wiki/EC2-%EB%A9%94%EB%AA%A8%EB%A6%AC-%EB%B6%80%EC%A1%B1%EC%9C%BC%EB%A1%9C-%EC%9D%B8%ED%95%9C-%EC%9D%B8%EC%8A%A4%ED%84%B4%EC%8A%A4-%ED%99%95%EC%9D%B8-%EC%83%81%ED%83%9C-%EC%8B%A4%ED%8C%A8)
 - [서버 통신 타임아웃](https://github.com/social-bookmark-9/backend/wiki/%EC%84%9C%EB%B2%84-%ED%86%B5%EC%8B%A0-%ED%83%80%EC%9E%84%EC%95%84%EC%9B%83)
-- [AWS 권한문제]()
+- [AWS CodeDeploy의 파일 생성 권한 이슈](https://github.com/social-bookmark-9/backend/wiki/AWS-%EA%B6%8C%ED%95%9C%EB%AC%B8%EC%A0%9C)
 
 ## 📝 Meeting Log
 - [22.03.09 (기획)](https://github.com/social-bookmark-9/backend/wiki/%EB%A9%98%ED%86%A0%EB%A7%81-(22.03.09))
