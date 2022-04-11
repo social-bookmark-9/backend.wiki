@@ -25,7 +25,7 @@
 ## 🤔 Discussion
 - [JPA Entity에서 기본형vs래퍼형](https://github.com/social-bookmark-9/backend/wiki/JPA-Entity%EC%97%90%EC%84%9C-%EA%B8%B0%EB%B3%B8%ED%98%95vs%EB%9E%98%ED%8D%BC%ED%98%95)
 - [로깅 전략(logback)](https://github.com/social-bookmark-9/backend/wiki/%EB%A1%9C%EA%B9%85-%EC%A0%84%EB%9E%B5)
-- [AWS CloudWatch 도입]()
+- [AWS CloudWatch 도입](https://github.com/social-bookmark-9/backend/wiki/AWS-CloudWatch-%EB%8F%84%EC%9E%85)
 
 ## 🐞 Trouble Shooting
 - [연관관계 매핑에 따른 비효율적인 로직](https://github.com/social-bookmark-9/backend/wiki/%EC%9E%98%EB%AA%BB%EB%90%9C-%EB%A7%A4%ED%95%91%EA%B4%80%EA%B3%84%EC%97%90-%EB%94%B0%EB%A5%B8-%EB%B9%84%ED%9A%A8%EC%9C%A8%EC%A0%81%EC%9D%B8-%EB%A1%9C%EC%A7%81-%EC%9E%91%EC%84%B1-%EB%AC%B8%EC%A0%9C)
